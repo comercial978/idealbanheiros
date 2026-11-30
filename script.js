@@ -91,4 +91,3 @@
     element.textContent = String(new Date().getFullYear());
   });
 })();
-
