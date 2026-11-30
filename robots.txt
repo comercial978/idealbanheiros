@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://idealbanheiros.com.br/sitemap.xml
+

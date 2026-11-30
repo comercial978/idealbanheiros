@@ -22,6 +22,30 @@ Transformar o site atual em um canal comercial claro, rápido e confiável, com 
 - Correção prioritária do fluxo de contato, da navegação móvel, do SEO básico e do desempenho das imagens.
 - Domínio de produção: `https://idealbanheiros.com.br/`.
 
-## Estado atual
+## Implementação
 
-Esta primeira entrega contém o escopo e o backlog. A tecnologia de implementação será escolhida no início do desenvolvimento, depois da validação do conteúdo, dos acessos e da hospedagem.
+O site foi implementado como uma experiência estática, sem dependências de execução:
+
+- `index.html`: página institucional completa;
+- `styles.css`: identidade visual e responsividade;
+- `script.js`: menu móvel, galeria, eventos e orçamento pelo WhatsApp;
+- `politica-de-privacidade.html`: política de tratamento de dados;
+- `404.html`: página de erro;
+- `assets/`: marca e imagens reais otimizadas em WebP;
+- `robots.txt` e `sitemap.xml`: base de indexação.
+
+**Prévia pública:** https://comercial978.github.io/idealbanheiros/
+
+### Executar localmente
+
+Sirva a raiz do repositório com qualquer servidor HTTP estático. Exemplo:
+
+```powershell
+python -m http.server 4173
+```
+
+Depois acesse `http://localhost:4173/`.
+
+### Publicação
+
+Copie os arquivos da raiz e a pasta `assets` para a hospedagem de `idealbanheiros.com.br`, preservando a estrutura de caminhos. Antes de substituir o site atual, confirme os dados comerciais, faça o teste real do WhatsApp/formulário e mantenha uma cópia da versão anterior para retorno.
